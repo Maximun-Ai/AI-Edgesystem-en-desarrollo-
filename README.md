@@ -564,3 +564,8 @@ Este proyecto sienta las bases para una nueva generación de asistentes personal
 ---
 
 **Licencia:** MIT — Máximun Project 2026
+
+
+## Palabras clave para búsqueda
+
+Agente de IA local, offline-first, modelos GGUF, llama.cpp, razonamiento jerárquico HRM, memoria RAG, Raspberry Pi 4B, Android ARM64, IoT, domótica, voz STT/TTS y openSUSE MicroOS.
